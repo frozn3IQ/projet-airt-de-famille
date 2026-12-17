@@ -196,6 +196,15 @@ video {
   box-shadow: 6px 6px 0 rgba(0, 0, 0, 0.35);
 }
 
+.dec {
+  background-color: #ffff;
+  width: max-content;
+  padding: 14px;
+  letter-spacing: 0.12em;
+  font-weight: bold;
+  box-shadow: 6px 6px 0 rgba(0, 0, 0, 0.35);
+}
+
 .agenda {
   display: flex;
   flex-direction: column;
@@ -245,6 +254,13 @@ table {
   background-color: #3fab6d;
 }
 
+.etiquette {
+  align-items: center;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
 th {
   border: 1px solid;
 }
@@ -268,6 +284,93 @@ thead {
 .table {
   padding: 20px 42px;
   background-color: #f5b1b8;
+}
+
+.arr {
+  display: flex;
+  flex-direction: column;
+  gap: 32px;
+  padding: 20px 42px;
+}
+
+.decouv {
+  display: flex;
+  width: max-content;
+  padding: 7px 16px;
+  background-color: #feea0f;
+  border: none;
+  font-weight: bold;
+  letter-spacing: 0.12em;
+}
+
+.inputblack {
+  background-color: black;
+}
+
+.clc {
+  display: flex;
+  flex-direction: row;
+  gap: 8px;
+  align-items: start;
+}
+
+.hn {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.cars {
+  background-color: black;
+  color: white;
+  border: 1px solid;
+  border-color: white;
+  width: max-content;
+  padding: 8px;
+}
+
+.carre {
+  display: flex;
+  flex-direction: row;
+  gap: 10px;
+  padding-top: 20px;
+}
+
+.press {
+  background-color: black;
+  color: white;
+  border: 1px solid;
+  border-color: white;
+  width: max-content;
+  padding: 7px 27px;
+}
+
+.footstart {
+  display: flex;
+  flex-direction: column;
+  gap: 25px;
+}
+
+.footmid {
+  display: flex;
+  flex-direction: column;
+  gap: 32px;
+  padding-top: 32px;
+}
+
+.in {
+  display: flex;
+  flex-direction: column;
+  align-items: start;
+  gap: 10px;
+}
+
+footer {
+  display: flex;
+  flex-direction: column;
+  background-color: black;
+  color: white;
+  padding: 42px 25px;
 }
 
 @media screen and (width > 375px) {
@@ -302,5 +405,31 @@ thead {
     border: none;
     width: max-content;
     font-weight: bold;
+  }
+
+  .horraires {
+    display: flex;
+    flex-direction: row;
+    gap: 48px;
+  }
+  .noel {
+    width: max-content;
+  }
+
+  .hn {
+    display: flex;
+    flex-direction: column;
+    gap: 48px;
+  }
+
+  .etiquette {
+    display: flex;
+    flex-direction: row;
+    gap: 12px;
+    align-items: end;
+  }
+
+  tbody {
+    width: 100%;
   }
 }
